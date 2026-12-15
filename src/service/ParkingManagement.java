@@ -24,6 +24,7 @@ public class ParkingManagement{
         for (Vehicle a : v) {
             if (a.getRegNumber().equals(regNumber) && a instanceof VisitorVehicle) {
                 ((VisitorVehicle) a).setOutTime(outTime);
+                v.remove(a);
                 return "Vehicle with Reg Number " + regNumber + " updated successfully";
             }
         }
